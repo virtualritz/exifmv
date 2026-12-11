@@ -41,7 +41,7 @@ serde = { version = "1", features = ["derive"] }
 simplelog = "0.12"
 toml = "1.1"
 trash = "5"
-walkdir = "2"
+walkdir = "3"
 indicatif = "0.18"
 indicatif-log-bridge = "0.2"
 xxhash-rust = { version = "0.8", features = ["xxh3"] }
